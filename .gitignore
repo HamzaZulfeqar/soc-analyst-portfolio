@@ -1,0 +1,13 @@
+private/
+raw/
+.env*
+*.evtx
+*.pcap*
+*.etl
+*.log
+*.pem
+*.key
+*.csv
+*.zip
+*.mp3
+*.wav
